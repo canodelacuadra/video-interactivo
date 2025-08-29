@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Video Interactivo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1 class="center">¿Qué es HTML, CSS y JS?</h1>
+        <div class="container-box">
+            <figure>
+                <video id="video" controls>
+                    <source src="video.mp4" type="video/mp4">
+                    Tu navegador no soporta video.
+                </video>
+            </figure>
+            <div id="mensajeInicio" class="oculto">
+                <p>¡Bienvenido! Observa con atención, habrá una pregunta al final.</p>
+            </div>
+
+            <div id="pregunta" class="oculto">
+                <p>¿Cuál de estos se usa para estilos?</p>
+                <button onclick="responder('HTML')">HTML</button>
+                <button onclick="responder('CSS')">CSS</button>
+                <button onclick="responder('JS')">JS</button>
+                <p id="feedback"></p>
+            </div>
+            <!-- Botón final oculto -->
+            <!-- Botón final -->
+            <button id="botonFinal" class="final oculto " onclick="window.location.href='https://www.w3schools.com/'">
+                ¿Quieres seguir aprendiendo?
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
