@@ -1,33 +1,7 @@
 # Video interactivo
-Hemos hecho un video simple interactivo que se puede ver desde index.html
-Subimos un video que se llama fexbox para que podamos hacer las siguientes actividades.
-##  Actividades
-1. Mensaje oculto. En el segundo 20 -30   lanza un mensaje que invite a que se preste atención
-
-2.  Pausa con Pregunta de Opción Múltiple
-
-Objetivo: Al minuto 1:30, el video se pausa y aparece una pregunta:
-“¿Qué propiedad convierte un contenedor en Flex?”
-
-
-
-3. Desafío de Código en Vivo
-
-Objetivo: En otra pausa, mostrar un ``<textarea>`` con CSS incompleto:
-````css
-/* completa la propiedad para centrar los items */
-.contenedor {
-  display: flex;
-  /* ??? */
-}
-````
-
-
-Validar la respuesta con JavaScript:
-````js
-if (respuesta.includes('justify-content: center')) {
-    alert('¡Correcto!');
-    player.play();
-}
-````
-4. Muestra un botón al finalizar el vídeo que te envíe a otra página web
+Vamos a crear una página web con un video interactivo. Durante la reproducción, aparecerán botones o preguntas en momentos específicos del video. Según la elección del usuario, se mostrarán mensajes o se tomará una acción (pausar, avanzar, mostrar otro contenido…)."
+## Tareas :
+1.  Insertar un video usando la etiqueta ``<video>`` . Añade la imagen flexbox.png como imagen de portada  o poster. Deberás crear dos controles personalizados. Crea dos botones: Reproducir y Pausar. Usa play() y pause() para controlar el video. 
+2. Crear botones que lleven a momentos específicos del video. Define 3 botones (Ej.: “Intro”, “Parte 1”, “Final”) Cada botón cambia el currentTime a un segundo determinado.
+3. Mostrar una pregunta cuando el video llega a un momento concreto. Usa el evento timeupdate para detectar cuando el video llega a, por ejemplo, el segundo 10.Pausa el video y muestra una pregunta en un div. Si el usuario responde, permite continuar con play().
+4. Reaccionar al final del video con un botón que invite a ver otro video
